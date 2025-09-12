@@ -119,7 +119,7 @@ const PROJECTS = [
   {
     title: "Arbitrage Odds (Django)",
     desc: "Aggregates sportsbook odds to surface potential arbitrage opportunities.",
-    href: "#",
+    href: "https://arbitrage-yisl.onrender.com",
   },
 ];
 
