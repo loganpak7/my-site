@@ -441,7 +441,7 @@ export default function Home() {
                   </table>
                 </div>
                 <p className="mt-3 text-xs text-neutral-400">
-                  Note: Static demo data. Connect to a live API or CSV to render real holdings.
+                  Note: This is a personal portfolio for demonstration purposes only and does not constitute financial advice.
                 </p>
               </div>
             </div>
