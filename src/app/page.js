@@ -27,7 +27,7 @@ import { PieChart, Pie, Cell, ResponsiveContainer, Tooltip as ReTooltip } from "
 
 // ===== Editable data (from your resume) =====
 const NAME = "Logan Pak";
-const TAGLINE = "BU Questrom (Class of 2027) – Finance Major • CS Minor • Seeking Internships (2025–26)";
+const TAGLINE = "Boston University (Class of 2027) – Business Administration Major (Finance Concentration) • Computer Science Minor • Seeking Internships (2025–26)";
 const LOCATION = "Boston, MA";
 const GPA = "3.45 / 4.00";
 const EMAIL = "loganpak7@gmail.com";
@@ -123,7 +123,7 @@ const PROJECTS = [
   },
 ];
 
-const GALLERY = ["/IMG_9430.jpeg", "/IMG_3952.JPG", "/IMG_5487.jpeg", "/IMG_4025.JPG"];
+const GALLERY = ["/IMG_9430.jpeg", "/IMG_3952.JPG", "/IMG_7054_Original.JPG", "/IMG_1692.jpeg"];
 
 
 // ===== Portfolio (latest weights; sum = 100%) =====
@@ -281,8 +281,9 @@ export default function Home() {
             <div className="grid gap-6 p-6 md:grid-cols-2">
               <div className="space-y-4">
                 <p>
-                  I&apos;m a sophomore at Boston University (Questrom) studying Finance with a minor in Computer Science.
-                  I love researching and analyzing businesses, while also staying active with jiu-jitsu, muay thai, lifting, and soccer.
+                  I&apos;m a junior at Boston University, majoring in Business Administration with a Finance concentration in the Questrom School of Business.
+                  I also am pursuing a minor in Computer Science in the College of Arts & Sciences.
+                  I love researching and analyzing businesses, while also staying active with jiu-jitsu, muay thai, lifting, skiing, and soccer.
                 </p>
                 <p>
                   Recently, I&apos;ve focused on financial modeling, valuation, and full-stack development. I enjoy
