@@ -33,7 +33,7 @@ const GPA = "3.45 / 4.00";
 const EMAIL = "loganpak7@gmail.com";
 const PHONE = "646-421-7290";
 const LINKEDIN_URL = "https://www.linkedin.com/in/logan-pak-50b36325a/";
-const RESUME_URL = "Finance Resume.docx (2) copy.pdf";
+const RESUME_URL = "Logan Pak 2025 Resume copy.docx.pdf";
 const HEADSHOT_URL = "/IMG_5371-Picsart-AiImageEnhancer.JPG";
 
 const LINKS = [
@@ -54,6 +54,16 @@ const SKILLS = [
 ];
 
 const CLUBS = [
+
+  {
+    title: "Alternative Investments Group — TMT LBO Modeling",
+    dates: "Sep 2025 – Present",
+    bullets: [
+      "Analyze TMT market trends, precedents, and value drivers to set revenue growth, margin, and capex assumptions.",
+      "Build a fully integrated LBO in Excel with operating projections, debt schedules across tranches, and return metrics (IRR, MoIC, cash-on-cash).",
+      "Run scenarios and sensitivities on financing mix, exit multiples, and operations; synthesize a thesis with specific risk/upsides and levers.",
+    ],
+  },
   {
     title: "Finance & Investments Club — Junior Analyst",
     dates: "Sep 2024 – Present",
@@ -81,6 +91,16 @@ const CLUBS = [
 ];
 
 const EXPERIENCES = [
+
+  {
+    role: "M&A Sourcing Intern",
+    org: "Deal Weaver Consultants LLC (Remote)",
+    dates: "Sep 2025 – Present",
+    bullets: [
+      "Identify and initiate contact with med spa owners and executives to uncover potential acquisition opportunities, conducting cold calls and consistent follow-ups to qualify leads and gauge seller interest.",
+      "Research and maintain a pipeline of target businesses, tracking key metrics and market trends to support the M&A deal team’s sourcing strategy.",
+    ],
+  },
   {
     role: "Market Research Analyst",
     org: "BeProduct (Remote)",
